@@ -7,7 +7,7 @@ const fs = require("fs");
 const pino = require("pino");
 
 const PREFIX = ".";
-const VIDEO_PATH = "./media/V26044gc0000dbfsorvog65p6vltbg8g.MP4";
+const VIDEO_PATH = "./V26044gc0000dbfsorvog65p6vltbg8g.MP4";
 
 async function startBot() {
   const { state, saveCreds } = await useMultiFileAuthState("./auth_info");
